@@ -2,7 +2,7 @@
   "$schema": "https://status.fountain.coach/business-architecture.schema.json",
   "schemaVersion": "fountain-coach.business-architecture.v1",
   "canonicalUrl": "https://status.fountain.coach/business-architecture.json",
-  "lastReviewed": "2026-09-08",
+  "lastReviewed": "2026-11-30",
   "publisher": {
     "id": "fountain-coach",
     "name": "Fountain Coach",
@@ -116,6 +116,19 @@
       "evidence": [
         "https://fountain.coach/",
         "https://status.fountain.coach/"
+      ]
+    },
+    {
+      "id": "governed-digital-business-operations",
+      "state": "in-development",
+      "label": {
+        "en": "Governed digital business operations"
+      },
+      "description": {
+        "en": "Owner-controlled coordination of reasoning voices, MIDI 2.0 instruments, authorization, persistent memory and witnessed operational outcomes. External services require separate admission and acceptance."
+      },
+      "evidence": [
+        "https://github.com/Fountain-Coach/.github/blob/main/FCIS-STACK.md"
       ]
     }
   ],
@@ -235,6 +248,30 @@
       },
       "authority": "https://instruments.fountain.coach/",
       "commercialStatus": "catalogue and architectural preview; not an operational marketplace"
+    },
+    {
+      "id": "fcis-operating-environment",
+      "state": "in-development",
+      "label": {
+        "en": "FCIS operating environment"
+      },
+      "role": {
+        "en": "Independent operating layer between intelligence providers and external economic services"
+      },
+      "authority": "https://github.com/Fountain-Coach/.github/blob/main/FCIS-STACK.md",
+      "commercialStatus": "commercial availability not established"
+    },
+    {
+      "id": "fcis-press",
+      "state": "in-development",
+      "label": {
+        "en": "FCIS Press"
+      },
+      "role": {
+        "en": "First intended commercial demonstrator for editorial proofs, correspondence, book production and delivery evidence"
+      },
+      "authority": "https://status.fountain.coach/",
+      "commercialStatus": "provider integration and live delivery acceptance pending"
     }
   ],
   "markets": [
@@ -298,6 +335,21 @@
       ],
       "note": {
         "en": "A future multi-sided platform hypothesis."
+      }
+    },
+    {
+      "id": "independent-digital-business-market",
+      "state": "proposed",
+      "label": {
+        "en": "Independent digital business"
+      },
+      "actors": [
+        "individuals",
+        "independent professionals",
+        "small businesses"
+      ],
+      "note": {
+        "en": "Initial market hypothesis; customers hold and pay for their own provider relationships. Customer demand and willingness to pay remain to be validated."
       }
     }
   ],
@@ -365,6 +417,25 @@
         "composition",
         "governance"
       ]
+    },
+    {
+      "id": "fcis-independent-operations-business",
+      "state": "proposed",
+      "label": {
+        "en": "FCIS independent operations software business"
+      },
+      "instrument": "software-licensing-and-maintenance-model",
+      "inputs": [
+        "software licensing",
+        "maintenance",
+        "specialized instruments",
+        "Skills",
+        "customer-owned provider accounts",
+        "direct provider billing"
+      ],
+      "claimBoundary": {
+        "en": "Fountain Coach provides software and operational competence, not financing or resale of external services; revenue and commercial availability are not established."
+      }
     }
   ],
   "wardleyMap": {
@@ -543,6 +614,26 @@
       },
       "nextValidation": {
         "en": "Compare bounded projects using explicit effort, acceptance, and reuse evidence."
+      }
+    },
+    {
+      "id": "fcis-independent-operating-layer",
+      "state": "proposed",
+      "label": {
+        "en": "FCIS can become an independent operating layer for digital business."
+      },
+      "nextValidation": {
+        "en": "Demonstrate an owner-authorized external service transaction from intention through provider receipt and verify customer demand and direct provider billing."
+      }
+    },
+    {
+      "id": "fcis-press-rapid-delivery",
+      "state": "proposed",
+      "label": {
+        "en": "Short reliable approval-to-receipt time can distinguish FCIS Press."
+      },
+      "nextValidation": {
+        "en": "Integrate and accept correspondence and regional book production providers, measure order cutoff, production and physical receipt, validate next-working-day regional delivery without promising it in advance."
       }
     }
   ],
