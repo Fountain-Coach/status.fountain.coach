@@ -38,6 +38,12 @@ assets. It is not a newly generated rewrite of the public status domain.
 
 ## Verify
 
+For an institutional semantic edition, run `python3 scripts/verify_semantic_projection.py`
+(with the JSON Schema validator installed). It verifies the connected graph, dated
+claim identities, human projection, equivalent discovery endpoints, structured
+metadata and internal links. The generator `scripts/render_semantic_projection.py`
+uses the existing architecture JSON and source-owned shells; `--check` is read-only.
+
 ```sh
 python3 scripts/verify_publication.py
 python3 scripts/verify_publication.py --against-live

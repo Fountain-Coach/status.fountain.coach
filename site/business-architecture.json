@@ -10,7 +10,7 @@
   },
   "governingFormula": "capability -> asset -> product or infrastructure -> market -> evidence",
   "purpose": {
-    "en": "A machine-readable strategic business architecture for distinguishing what Fountain Coach can repeatedly do, what it maintains, what it offers, where value may form, and what evidence supports each claim."
+    "en": "The public institutional self-description of Fountain Coach: its formative work, current direction, capabilities, products, economic relationships and bounded evidence."
   },
   "stateVocabulary": {
     "existing": {
@@ -128,7 +128,7 @@
         "en": "Owner-controlled coordination of reasoning voices, MIDI 2.0 instruments, authorization, persistent memory and witnessed operational outcomes. External services require separate admission and acceptance."
       },
       "evidence": [
-        "https://github.com/Fountain-Coach/.github/blob/main/FCIS-STACK.md"
+        "https://github.com/Fountain-Coach/.github/blob/7da9b62ea515e5dab4ef7fe0e5787c3fd7e8b25f/FCIS-STACK.md"
       ]
     }
   ],
@@ -215,11 +215,17 @@
         "en": "Reframe"
       },
       "role": {
-        "en": "Flagship product and reference implementation"
+        "en": "Formative reference product for sustained manuscript work; remains a distinct product under development."
       },
       "authority": "https://book.fountain.coach/",
       "repository": "https://github.com/Fountain-Coach/midi2-gpu-fabric",
-      "commercialStatus": "not established by this public projection"
+      "commercialStatus": "not established by this public projection",
+      "assessment": {
+        "asOf": "2026-11-30",
+        "development": "in-development",
+        "operationalAcceptance": "not-established-by-this-projection",
+        "commercialAvailability": "not-established-by-this-projection"
+      }
     },
     {
       "id": "midi2-documentation-and-components",
@@ -229,7 +235,13 @@
       },
       "authority": "https://midi2.fountain.coach/",
       "repository": "https://github.com/Fountain-Coach/midi2",
-      "commercialStatus": "not asserted"
+      "commercialStatus": "not asserted",
+      "assessment": {
+        "asOf": "2026-11-30",
+        "development": "open-infrastructure",
+        "operationalAcceptance": "public-documentation-evidenced-not-runtime-acceptance",
+        "commercialAvailability": "not-applicable-or-not-asserted"
+      }
     },
     {
       "id": "fcis-kit",
@@ -238,7 +250,13 @@
         "en": "FCIS-KIT developer platform"
       },
       "authority": "https://governance.fountain.coach/chapters/93-instrument-creation-is-a-governed-promotion-path/",
-      "commercialStatus": "proposed platform business"
+      "commercialStatus": "proposed platform business",
+      "assessment": {
+        "asOf": "2026-11-30",
+        "development": "in-development",
+        "operationalAcceptance": "not-established-by-this-projection",
+        "commercialAvailability": "not-established-by-this-projection"
+      }
     },
     {
       "id": "midi2-instrument-catalogue",
@@ -247,7 +265,13 @@
         "en": "MIDI 2.0 instrument catalogue"
       },
       "authority": "https://instruments.fountain.coach/",
-      "commercialStatus": "catalogue and architectural preview; not an operational marketplace"
+      "commercialStatus": "catalogue and architectural preview; not an operational marketplace",
+      "assessment": {
+        "asOf": "2026-11-30",
+        "development": "experimental",
+        "operationalAcceptance": "catalogue-demonstrated-not-marketplace-acceptance",
+        "commercialAvailability": "not-established-by-this-projection"
+      }
     },
     {
       "id": "fcis-operating-environment",
@@ -258,8 +282,14 @@
       "role": {
         "en": "Independent operating layer between intelligence providers and external economic services"
       },
-      "authority": "https://github.com/Fountain-Coach/.github/blob/main/FCIS-STACK.md",
-      "commercialStatus": "commercial availability not established"
+      "authority": "https://github.com/Fountain-Coach/.github/blob/7da9b62ea515e5dab4ef7fe0e5787c3fd7e8b25f/FCIS-STACK.md",
+      "commercialStatus": "commercial availability not established",
+      "assessment": {
+        "asOf": "2026-11-30",
+        "development": "in-development",
+        "operationalAcceptance": "not-established-by-this-projection",
+        "commercialAvailability": "not-established-by-this-projection"
+      }
     },
     {
       "id": "fcis-press",
@@ -270,8 +300,14 @@
       "role": {
         "en": "First intended commercial demonstrator for editorial proofs, correspondence, book production and delivery evidence"
       },
-      "authority": "https://status.fountain.coach/",
-      "commercialStatus": "provider integration and live delivery acceptance pending"
+      "authority": "https://status.fountain.coach/product-fields/#fcis-press",
+      "commercialStatus": "provider integration and live delivery acceptance pending",
+      "assessment": {
+        "asOf": "2026-11-30",
+        "development": "in-development",
+        "operationalAcceptance": "not-established-by-this-projection",
+        "commercialAvailability": "not-established-by-this-projection"
+      }
     }
   ],
   "markets": [
@@ -461,7 +497,7 @@
         },
         "stage": "custom-built",
         "related": [
-          "fcis-kit"
+          "fcis-kit-component"
         ]
       },
       {
@@ -471,7 +507,7 @@
         },
         "stage": "custom-built",
         "related": [
-          "midi2-orchestration"
+          "midi2-model-component"
         ]
       },
       {
@@ -511,6 +547,35 @@
           "en": "Commodity compute"
         },
         "stage": "commodity-utility"
+      },
+      {
+        "id": "fcis-operating-component",
+        "label": {
+          "en": "FCIS operating environment"
+        },
+        "stage": "custom-built",
+        "related": [
+          "fcis-kit-component",
+          "ai-model-providers"
+        ]
+      },
+      {
+        "id": "fcis-press-component",
+        "label": {
+          "en": "FCIS Press"
+        },
+        "stage": "genesis",
+        "related": [
+          "fcis-operating-component",
+          "external-production-component"
+        ]
+      },
+      {
+        "id": "external-production-component",
+        "label": {
+          "en": "External production and delivery"
+        },
+        "stage": "commodity-utility"
       }
     ],
     "boundary": {
@@ -528,18 +593,26 @@
         "https://fountain.coach/",
         "https://status.fountain.coach/",
         "https://governance.fountain.coach/"
-      ]
+      ],
+      "asOf": "2026-11-30",
+      "boundary": {
+        "en": "Public documentary evidence only; not a private runtime or commercial acceptance claim."
+      }
     },
     {
       "id": "evidence-reframe-reference",
       "claim": {
-        "en": "Reframe is the current flagship product and reference implementation."
+        "en": "Reframe is the formative reference product; its published Book documents that development context."
       },
       "lifecycle": "evidenced",
       "sources": [
         "https://book.fountain.coach/",
         "https://governance.fountain.coach/"
-      ]
+      ],
+      "asOf": "2026-11-30",
+      "boundary": {
+        "en": "Public documentary evidence only; not a private runtime or commercial acceptance claim."
+      }
     },
     {
       "id": "evidence-midi2-representation",
@@ -550,7 +623,11 @@
       "sources": [
         "https://midi2.fountain.coach/",
         "https://github.com/Fountain-Coach/midi2"
-      ]
+      ],
+      "asOf": "2026-11-30",
+      "boundary": {
+        "en": "Public documentary evidence only; not a private runtime or commercial acceptance claim."
+      }
     },
     {
       "id": "evidence-instrument-catalogue",
@@ -561,7 +638,11 @@
       "sources": [
         "https://instruments.fountain.coach/",
         "https://governance.fountain.coach/chapters/93-instrument-creation-is-a-governed-promotion-path/"
-      ]
+      ],
+      "asOf": "2026-11-30",
+      "boundary": {
+        "en": "Public documentary evidence only; not a private runtime or commercial acceptance claim."
+      }
     },
     {
       "id": "evidence-commercial-claims",
@@ -572,7 +653,69 @@
       "sources": [
         "https://status.fountain.coach/transparency/",
         "https://status.fountain.coach/evidence/"
-      ]
+      ],
+      "asOf": "2026-11-30",
+      "boundary": {
+        "en": "Public documentary evidence only; not a private runtime or commercial acceptance claim."
+      }
+    },
+    {
+      "id": "evidence-fcis-contract",
+      "claim": {
+        "en": "A public FCIS architecture specifies owner authority, instrument communication, voice identity and FountainStore continuity."
+      },
+      "lifecycle": "evidenced",
+      "sources": [
+        "https://github.com/Fountain-Coach/.github/blob/7da9b62ea515e5dab4ef7fe0e5787c3fd7e8b25f/FCIS-STACK.md"
+      ],
+      "asOf": "2026-11-30",
+      "boundary": {
+        "en": "Evidence of a published design contract, not complete implementation, deployment or admission."
+      }
+    },
+    {
+      "id": "evidence-press-intent",
+      "claim": {
+        "en": "FCIS Press is the intended first commercial demonstrator of the operating environment."
+      },
+      "lifecycle": "proposed",
+      "sources": [
+        "https://status.fountain.coach/product-fields/#fcis-press",
+        "https://status.fountain.coach/business-model/"
+      ],
+      "asOf": "2026-11-30",
+      "boundary": {
+        "en": "Editorial strategy only. No live provider transaction, delivery guarantee or commercial availability established."
+      }
+    },
+    {
+      "id": "evidence-independent-business",
+      "claim": {
+        "en": "The proposed model is software and competence with customer-owned service accounts and direct provider billing."
+      },
+      "lifecycle": "proposed",
+      "sources": [
+        "https://status.fountain.coach/business-model/"
+      ],
+      "asOf": "2026-11-30",
+      "boundary": {
+        "en": "No verified customers, revenue, provider partnership or willingness-to-pay evidence."
+      }
+    },
+    {
+      "id": "evidence-rapid-delivery",
+      "claim": {
+        "en": "Short approval-to-receipt time is a strategic validation objective."
+      },
+      "lifecycle": "proposed",
+      "sources": [
+        "https://status.fountain.coach/product-fields/#fcis-press",
+        "https://status.fountain.coach/business-model/"
+      ],
+      "asOf": "2026-11-30",
+      "boundary": {
+        "en": "Measure provider cutoff, production, dispatch and receipt separately; no delivery SLA established."
+      }
     }
   ],
   "strategicHypotheses": [
@@ -678,5 +821,418 @@
   ],
   "claimBoundary": {
     "en": "This object is a public strategic projection. It does not establish commercial availability, revenue, customer numbers, private runtime completeness, or hardware interoperability unless a linked authority explicitly does so."
+  },
+  "institution": {
+    "id": "fountain-coach",
+    "label": {
+      "en": "Fountain Coach"
+    },
+    "purpose": {
+      "en": "Help people turn intentions into accountable work while keeping authority and continuity in their own hands."
+    },
+    "position": {
+      "en": "An independent operating layer between intelligence and the real economy."
+    },
+    "description": {
+      "en": "Fountain Coach develops software that connects human intention with competent reasoning and authorized action. The owner retains control of the work, its memory and its service relationships."
+    },
+    "authority": "https://status.fountain.coach/company/"
+  },
+  "narrative": [
+    {
+      "id": "origin",
+      "entity": "reframe",
+      "title": {
+        "en": "Reframe — where the work began"
+      },
+      "text": {
+        "en": "Working with complex manuscripts raised a practical question: how can intelligence accompany a person through a sustained creative process without taking ownership of the work? Reframe is the formative reference product through which the reusable foundations were developed."
+      },
+      "url": "https://status.fountain.coach/reframe/"
+    },
+    {
+      "id": "discovery",
+      "entity": "fcis-operating-environment",
+      "title": {
+        "en": "FCIS — from reasoning to action"
+      },
+      "text": {
+        "en": "The foundations point beyond writing. FCIS is being developed as an owner-controlled operating environment in which distinct reasoning voices, governed instruments, authorization and durable memory connect an intention to an observable result."
+      },
+      "url": "https://status.fountain.coach/foundation/"
+    },
+    {
+      "id": "realization",
+      "entity": "fcis-press",
+      "title": {
+        "en": "FCIS Press — from a sentence to a physical object"
+      },
+      "text": {
+        "en": "The first intended commercial demonstrator brings this architecture into everyday life: compose a letter or book, approve a readable proof, select a production and delivery service, and retain evidence of the outcome. Short, reliable time from approval to receipt is the objective. Next-working-day regional delivery is a validation target, not a promise."
+      },
+      "url": "https://status.fountain.coach/product-fields/#fcis-press"
+    },
+    {
+      "id": "horizon",
+      "entity": "independent-digital-business-market",
+      "title": {
+        "en": "Independent digital business"
+      },
+      "text": {
+        "en": "The longer-term direction is an intelligent operating environment for individuals, independent professionals and small businesses. Customers would contract with service providers directly; Fountain Coach would provide software, maintenance and specialized competence. This is a market hypothesis, not established commercial traction."
+      },
+      "url": "https://status.fountain.coach/business-model/"
+    }
+  ],
+  "semanticComponents": [
+    {
+      "id": "human-owner",
+      "label": {
+        "en": "Human owner"
+      },
+      "kind": "actor",
+      "state": "existing",
+      "description": {
+        "en": "Directs the work and retains decision authority."
+      },
+      "authority": "https://status.fountain.coach/product-fields/",
+      "assessment": {
+        "asOf": "2026-11-30",
+        "development": "existing",
+        "operationalAcceptance": "not-established-by-this-projection",
+        "commercialAvailability": "not-applicable-or-not-asserted"
+      }
+    },
+    {
+      "id": "reasoning-providers",
+      "label": {
+        "en": "Independent reasoning providers"
+      },
+      "kind": "external-dependency",
+      "state": "existing",
+      "description": {
+        "en": "Supply reasoning under separately chosen arrangements; not owned by Fountain Coach."
+      },
+      "authority": "https://status.fountain.coach/product-fields/",
+      "assessment": {
+        "asOf": "2026-11-30",
+        "development": "existing",
+        "operationalAcceptance": "not-established-by-this-projection",
+        "commercialAvailability": "not-applicable-or-not-asserted"
+      }
+    },
+    {
+      "id": "moderator-role",
+      "label": {
+        "en": "Moderator"
+      },
+      "kind": "voice-role",
+      "state": "in-development",
+      "description": {
+        "en": "Coordinates the intended composition of voices."
+      },
+      "authority": "https://github.com/Fountain-Coach/.github/blob/7da9b62ea515e5dab4ef7fe0e5787c3fd7e8b25f/FCIS-STACK.md",
+      "assessment": {
+        "asOf": "2026-11-30",
+        "development": "in-development",
+        "operationalAcceptance": "not-established-by-this-projection",
+        "commercialAvailability": "not-applicable-or-not-asserted"
+      }
+    },
+    {
+      "id": "setzerin-role",
+      "label": {
+        "en": "Setzerin"
+      },
+      "kind": "voice-role",
+      "state": "in-development",
+      "description": {
+        "en": "Intended editorial and typesetting competence for readable proofs."
+      },
+      "authority": "https://status.fountain.coach/product-fields/",
+      "assessment": {
+        "asOf": "2026-11-30",
+        "development": "in-development",
+        "operationalAcceptance": "not-established-by-this-projection",
+        "commercialAvailability": "not-applicable-or-not-asserted"
+      }
+    },
+    {
+      "id": "owner-authorization",
+      "label": {
+        "en": "Owner authorization"
+      },
+      "kind": "governed-component",
+      "state": "in-development",
+      "description": {
+        "en": "The architecture separates human approval from agent execution."
+      },
+      "authority": "https://github.com/Fountain-Coach/.github/blob/7da9b62ea515e5dab4ef7fe0e5787c3fd7e8b25f/FCIS-STACK.md",
+      "assessment": {
+        "asOf": "2026-11-30",
+        "development": "in-development",
+        "operationalAcceptance": "not-established-by-this-projection",
+        "commercialAvailability": "not-applicable-or-not-asserted"
+      }
+    },
+    {
+      "id": "fountainstore-memory",
+      "label": {
+        "en": "FountainStore"
+      },
+      "kind": "governed-component",
+      "state": "in-development",
+      "description": {
+        "en": "Durable owner-controlled memory and evidence in the FCIS architecture."
+      },
+      "authority": "https://github.com/Fountain-Coach/.github/blob/7da9b62ea515e5dab4ef7fe0e5787c3fd7e8b25f/FCIS-STACK.md",
+      "assessment": {
+        "asOf": "2026-11-30",
+        "development": "in-development",
+        "operationalAcceptance": "not-established-by-this-projection",
+        "commercialAvailability": "not-applicable-or-not-asserted"
+      }
+    },
+    {
+      "id": "witness-role",
+      "label": {
+        "en": "Witness"
+      },
+      "kind": "voice-role",
+      "state": "in-development",
+      "description": {
+        "en": "Intended role for observing and reporting outcomes without fabricating evidence."
+      },
+      "authority": "https://status.fountain.coach/product-fields/",
+      "assessment": {
+        "asOf": "2026-11-30",
+        "development": "in-development",
+        "operationalAcceptance": "not-established-by-this-projection",
+        "commercialAvailability": "not-applicable-or-not-asserted"
+      }
+    },
+    {
+      "id": "production-providers",
+      "label": {
+        "en": "External production and delivery providers"
+      },
+      "kind": "external-dependency",
+      "state": "proposed",
+      "description": {
+        "en": "Prospective postal, printing and logistics integrations; no partnership or admitted integration asserted."
+      },
+      "authority": "https://status.fountain.coach/product-fields/",
+      "assessment": {
+        "asOf": "2026-11-30",
+        "development": "proposed",
+        "operationalAcceptance": "not-established-by-this-projection",
+        "commercialAvailability": "not-applicable-or-not-asserted"
+      }
+    },
+    {
+      "id": "digital-service-providers",
+      "label": {
+        "en": "External digital service providers"
+      },
+      "kind": "external-dependency",
+      "state": "proposed",
+      "description": {
+        "en": "Prospective hosting, domain and other service integrations."
+      },
+      "authority": "https://status.fountain.coach/product-fields/",
+      "assessment": {
+        "asOf": "2026-11-30",
+        "development": "proposed",
+        "operationalAcceptance": "not-established-by-this-projection",
+        "commercialAvailability": "not-applicable-or-not-asserted"
+      }
+    },
+    {
+      "id": "midi2-instrument-plane",
+      "label": {
+        "en": "MIDI 2.0 instrument plane"
+      },
+      "kind": "governed-component",
+      "state": "in-development",
+      "description": {
+        "en": "MIDI-CI discovery and governed instrument communication; implementation and hardware claims remain separate."
+      },
+      "authority": "https://github.com/Fountain-Coach/.github/blob/7da9b62ea515e5dab4ef7fe0e5787c3fd7e8b25f/FCIS-STACK.md",
+      "assessment": {
+        "asOf": "2026-11-30",
+        "development": "in-development",
+        "operationalAcceptance": "not-established-by-this-projection",
+        "commercialAvailability": "not-applicable-or-not-asserted"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "source": "fountain-coach",
+      "predicate": "develops",
+      "target": "reframe",
+      "claim": "evidence-reframe-reference",
+      "asOf": "2026-11-30"
+    },
+    {
+      "source": "fountain-coach",
+      "predicate": "develops",
+      "target": "fcis-operating-environment",
+      "claim": "evidence-fcis-contract",
+      "asOf": "2026-11-30"
+    },
+    {
+      "source": "reframe",
+      "predicate": "informs",
+      "target": "fcis-operating-environment",
+      "claim": "evidence-fcis-contract",
+      "asOf": "2026-11-30"
+    },
+    {
+      "source": "fcis-operating-environment",
+      "predicate": "uses-foundation",
+      "target": "fcis-kit",
+      "claim": "evidence-fcis-contract",
+      "asOf": "2026-11-30"
+    },
+    {
+      "source": "fcis-operating-environment",
+      "predicate": "uses-foundation",
+      "target": "midi2-instrument-plane",
+      "claim": "evidence-fcis-contract",
+      "asOf": "2026-11-30"
+    },
+    {
+      "source": "midi2-instrument-plane",
+      "predicate": "builds-on",
+      "target": "midi2-machine-readable-representation",
+      "claim": "evidence-midi2-representation",
+      "asOf": "2026-11-30"
+    },
+    {
+      "source": "fcis-operating-environment",
+      "predicate": "designed-for",
+      "target": "human-owner",
+      "claim": "evidence-fcis-contract",
+      "asOf": "2026-11-30"
+    },
+    {
+      "source": "fcis-operating-environment",
+      "predicate": "designed-to-coordinate",
+      "target": "reasoning-providers",
+      "claim": "evidence-fcis-contract",
+      "asOf": "2026-11-30"
+    },
+    {
+      "source": "fcis-operating-environment",
+      "predicate": "designed-to-coordinate",
+      "target": "moderator-role",
+      "claim": "evidence-fcis-contract",
+      "asOf": "2026-11-30"
+    },
+    {
+      "source": "fcis-operating-environment",
+      "predicate": "designed-to-use",
+      "target": "owner-authorization",
+      "claim": "evidence-fcis-contract",
+      "asOf": "2026-11-30"
+    },
+    {
+      "source": "fcis-operating-environment",
+      "predicate": "designed-to-use",
+      "target": "fountainstore-memory",
+      "claim": "evidence-fcis-contract",
+      "asOf": "2026-11-30"
+    },
+    {
+      "source": "fcis-operating-environment",
+      "predicate": "intended-demonstrator",
+      "target": "fcis-press",
+      "claim": "evidence-press-intent",
+      "asOf": "2026-11-30"
+    },
+    {
+      "source": "fcis-operating-environment",
+      "predicate": "develops-capability",
+      "target": "governed-digital-business-operations",
+      "claim": "evidence-fcis-contract",
+      "asOf": "2026-11-30"
+    },
+    {
+      "source": "fcis-press",
+      "predicate": "intended-voice",
+      "target": "setzerin-role",
+      "claim": "evidence-press-intent",
+      "asOf": "2026-11-30"
+    },
+    {
+      "source": "fcis-press",
+      "predicate": "intended-voice",
+      "target": "witness-role",
+      "claim": "evidence-press-intent",
+      "asOf": "2026-11-30"
+    },
+    {
+      "source": "fcis-press",
+      "predicate": "proposed-integration",
+      "target": "production-providers",
+      "claim": "evidence-press-intent",
+      "asOf": "2026-11-30"
+    },
+    {
+      "source": "fcis-operating-environment",
+      "predicate": "proposed-integration",
+      "target": "digital-service-providers",
+      "claim": "evidence-independent-business",
+      "asOf": "2026-11-30"
+    },
+    {
+      "source": "fcis-press",
+      "predicate": "validation-target",
+      "target": "fcis-press-rapid-delivery",
+      "claim": "evidence-rapid-delivery",
+      "asOf": "2026-11-30"
+    },
+    {
+      "source": "fcis-operating-environment",
+      "predicate": "target-market",
+      "target": "independent-digital-business-market",
+      "claim": "evidence-independent-business",
+      "asOf": "2026-11-30"
+    },
+    {
+      "source": "fcis-operating-environment",
+      "predicate": "proposed-business-model",
+      "target": "fcis-independent-operations-business",
+      "claim": "evidence-independent-business",
+      "asOf": "2026-11-30"
+    },
+    {
+      "source": "fcis-press",
+      "predicate": "target-market",
+      "target": "independent-digital-business-market",
+      "claim": "evidence-independent-business",
+      "asOf": "2026-11-30"
+    },
+    {
+      "source": "reframe",
+      "predicate": "target-market",
+      "target": "reframe-product-market",
+      "claim": "evidence-reframe-reference",
+      "asOf": "2026-11-30"
+    }
+  ],
+  "semanticRevision": "2026-11-30-institutional-v1",
+  "semanticContract": {
+    "version": "1.1",
+    "compatibility": "Additive extension of v1 inventory fields. Stable IDs are local to this document; relationships reference those IDs. No runtime admission implied.",
+    "humanProjection": "https://status.fountain.coach/",
+    "evidenceProjection": "https://status.fountain.coach/evidence/",
+    "assessmentAxes": [
+      "development",
+      "operationalAcceptance",
+      "commercialAvailability"
+    ],
+    "authority": "https://status.fountain.coach/for-agents/bootstrap.json"
   }
 }

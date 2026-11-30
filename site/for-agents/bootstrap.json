@@ -1,12 +1,12 @@
 {
   "schemaVersion": "fountain-coach.agent-bootstrap.v1",
-  "lastReviewed": "2026-08-19",
+  "lastReviewed": "2026-11-30",
   "purpose": "Institutional bootstrap and authority router for agents beginning at status.fountain.coach.",
   "canonicalUrl": "https://status.fountain.coach/for-agents/bootstrap.json",
   "public": true,
   "status": "public-router",
   "freshness": {
-    "snapshotAsOf": "2026-08-19",
+    "snapshotAsOf": "2026-11-30",
     "rule": "This document routes to authorities. Its snapshot date does not replace the freshness semantics of a linked authority. Read the linked source before making a current claim."
   },
   "startHere": {
@@ -19,27 +19,30 @@
     "transparency": "https://status.fountain.coach/transparency/",
     "businessArchitecture": "https://status.fountain.coach/business-architecture/",
     "businessArchitectureJson": "https://status.fountain.coach/business-architecture.json",
-    "thisBootstrap": "https://status.fountain.coach/for-agents/"
+    "thisBootstrap": "https://status.fountain.coach/for-agents/",
+    "overview": "https://status.fountain.coach/",
+    "fcisPress": "https://status.fountain.coach/product-fields/#fcis-press",
+    "businessModel": "https://status.fountain.coach/business-model/"
   },
   "discovery": {
     "canonicalJson": "https://status.fountain.coach/for-agents/bootstrap.json",
     "wellKnownJson": "https://status.fountain.coach/.well-known/agent-bootstrap.json",
     "llmsText": "https://status.fountain.coach/llms.txt",
     "businessArchitectureJson": "https://status.fountain.coach/business-architecture.json",
-    "rule": "These discovery routes are equivalent entry points to this same JSON router. If the canonical JSON cannot be read, the HTML projection must not be treated as the machine bootstrap. Apply bootstrap-unreachable and STOP."
+    "rule": "The two JSON endpoints expose the same router. If both are unreachable, do not claim machine bootstrap authority from the HTML alone. Ordinary human reading remains possible."
   },
   "company": {
     "id": "fountain-coach",
     "name": "Fountain Coach",
-    "role": "Software- und Produktentwicklungsunternehmen",
-    "reframeRelationship": "Reframe ist die Flagship-Anwendung, nicht das Unternehmen als Ganzes.",
+    "role": "Independent software and product-development enterprise",
+    "reframeRelationship": "Formative reference product for sustained manuscript work; remains a distinct product under development.",
     "publicAuthority": {
       "authorityFor": [
         "public company description",
         "public product structure"
       ],
       "canonicalUrl": "https://status.fountain.coach/company/",
-      "sourceRepository": "https://github.com/Fountain-Coach/Fountain-Coach.github.io",
+      "sourceRepository": "https://github.com/Fountain-Coach/status.fountain.coach",
       "public": true,
       "status": "public-projection",
       "readNext": [
@@ -72,7 +75,16 @@
     "schemaUrl": "https://status.fountain.coach/business-architecture.schema.json",
     "status": "public-strategic-projection",
     "formula": "capability -> asset -> product or infrastructure -> market -> evidence",
-    "boundary": "This projection does not establish commercial availability, revenue, customer numbers, private runtime completeness, or hardware interoperability unless a linked authority explicitly does so."
+    "boundary": "This projection does not establish commercial availability, revenue, customer numbers, private runtime completeness, or hardware interoperability unless a linked authority explicitly does so.",
+    "semanticRevision": "2026-11-30-institutional-v1",
+    "relationshipField": "relationships",
+    "narrativeField": "narrative",
+    "claimField": "evidenceLedger",
+    "assessmentAxes": [
+      "development",
+      "operationalAcceptance",
+      "commercialAvailability"
+    ]
   },
   "products": {
     "authorityFor": [
@@ -82,10 +94,12 @@
     "public": true,
     "status": "public-projection",
     "readNext": [
+      "https://status.fountain.coach/business-architecture.json",
+      "https://status.fountain.coach/product-fields/#fcis-press",
       "https://book.fountain.coach/",
-      "https://github.com/Fountain-Coach"
+      "https://github.com/Fountain-Coach/.github/blob/7da9b62ea515e5dab4ef7fe0e5787c3fd7e8b25f/FCIS-STACK.md"
     ],
-    "boundary": "A product field is not automatically a released product. Resolve capability, executable, acceptance, and release status separately."
+    "boundary": "A product field is not automatically a released product. Use the architecture graph, dated claims and separate maturity, operational acceptance and commercial availability assessments."
   },
   "repositories": [
     {
@@ -137,7 +151,7 @@
       "agents": "https://github.com/Fountain-Coach/Reframe-Refactoring/blob/main/AGENTS.md",
       "plans": "https://github.com/Fountain-Coach/Reframe-Refactoring/blob/main/PLANS.md",
       "skills": [
-        "repository-scoped .codex/skills/ (private; resolve when authorized)"
+        "Historical repository projections; resolve active owned Skills through authorized FountainStore access."
       ],
       "evidence": "https://github.com/Fountain-Coach/Reframe-Refactoring",
       "status": "historical-and-internal-authoring"
@@ -159,7 +173,7 @@
       "agents": "private repository AGENTS.md",
       "plans": "private repository PLANS.md",
       "skills": [
-        "repository-scoped .codex/skills/ (private)"
+        "Historical repository projections; resolve active owned Skills through authorized FountainStore access."
       ],
       "stopWithoutAccess": true,
       "stopReason": "Public governance is not runtime truth. required authority unavailable -> STOP."
@@ -245,7 +259,7 @@
       "authorityFor": "public company identity and product distinction",
       "canonicalUrl": "https://status.fountain.coach/company/",
       "public": true,
-      "sourceRepository": "https://github.com/Fountain-Coach/Fountain-Coach.github.io",
+      "sourceRepository": "https://github.com/Fountain-Coach/status.fountain.coach",
       "status": "public-projection",
       "readNext": [
         "https://github.com/Fountain-Coach"
@@ -254,7 +268,7 @@
     "productIntent": {
       "authorityFor": "Reframe product intent, architecture decisions, normative target states, and refactoring governance",
       "canonicalUrl": "https://governance.fountain.coach/",
-      "sourceRepository": "https://github.com/Fountain-Coach/Reframe-Refactoring",
+      "sourceRepository": "https://github.com/Fountain-Coach/governance.fountain.coach",
       "public": true,
       "status": "governance-projection",
       "notRuntimeTruth": true
@@ -276,7 +290,7 @@
       "layers": {
         "AGENTS.md": "rules, invariants, boundaries, and routing",
         "PLANS.md": "current or planned multi-step work and bounded implementation phases",
-        "Skills": "executable procedures and acceptance workflows",
+        "Skills": "Owner-authorized active procedures and immutable revisions in FountainStore; source and provider copies are explicitly bounded projections.",
         "Tools/MCP/Environment": "available external capabilities and execution environment; not governance truth"
       },
       "readNext": [
@@ -347,6 +361,15 @@
       "public": true,
       "status": "router",
       "rule": "This bootstrap never overrides a repository, Store, contract, evidence, or release authority."
+    },
+    "fcisArchitecture": {
+      "authorityFor": "Public FCIS design contract and architectural intent; not runtime admission",
+      "canonicalUrl": "https://github.com/Fountain-Coach/.github/blob/7da9b62ea515e5dab4ef7fe0e5787c3fd7e8b25f/FCIS-STACK.md",
+      "sourceRepository": "https://github.com/Fountain-Coach/.github",
+      "sourceRevision": "7da9b62ea515e5dab4ef7fe0e5787c3fd7e8b25f",
+      "public": true,
+      "status": "public-design-contract",
+      "notRuntimeTruth": true
     }
   },
   "statusSemantics": {
@@ -382,10 +405,11 @@
     {
       "id": "skills",
       "name": "Skills",
-      "authorityFor": "executable procedures",
+      "authorityFor": "Active owner-authorized Skills and immutable revisions in FountainStore",
       "public": false,
-      "canonicalUrl": "https://github.com/Fountain-Coach/midi2-gpu-fabric/tree/main/.codex/skills",
-      "stopWithoutAccess": true
+      "canonicalUrl": "https://github.com/Fountain-Coach/.github/blob/7da9b62ea515e5dab4ef7fe0e5787c3fd7e8b25f/docs/FCIS-Skill-Custody-and-Publication.md",
+      "stopWithoutAccess": true,
+      "rule": "This public contract describes custody only. Resolve actual active Skills through authorized FCIS access; repository copies are historical or explicit projections."
     },
     {
       "id": "environment",
@@ -501,5 +525,6 @@
       "action": "STOP",
       "authority": "evidence"
     }
-  ]
+  ],
+  "semanticRevision": "2026-11-30-institutional-v1"
 }

@@ -1,28 +1,21 @@
-# Fountain Coach Agent Discovery
+# Fountain Coach — institutional self-description
 
-Source-owned Status public edition:
-https://github.com/Fountain-Coach/status.fountain.coach
+> Fountain Coach develops an independent operating layer between intelligence and the real economy. Reframe is the formative reference product. FCIS is the owner-controlled operating environment under development; FCIS Press is its intended first commercial demonstrator. Proposed provider integrations, next-working-day regional delivery and revenue are not established commercial facts.
 
-This repository owns the complete status.fountain.coach publication; live HTTPS is a separate release witness.
+Semantic edition: 2026-11-30-institutional-v1
 
-Canonical machine-readable bootstrap:
-https://status.fountain.coach/for-agents/bootstrap.json
+## Start here
+- [Human narrative](https://status.fountain.coach/)
+- [Canonical agent bootstrap](https://status.fountain.coach/for-agents/bootstrap.json)
+- [Equivalent well-known bootstrap](https://status.fountain.coach/.well-known/agent-bootstrap.json)
+- [Institutional architecture JSON](https://status.fountain.coach/business-architecture.json)
+- [JSON Schema](https://status.fountain.coach/business-architecture.schema.json)
+- [Dated evidence ledger](https://status.fountain.coach/evidence/)
+- [Business model](https://status.fountain.coach/business-model/)
+- [Authority and reading guidance](https://status.fountain.coach/for-agents/)
 
-Equivalent discovery route:
-https://status.fountain.coach/.well-known/agent-bootstrap.json
+## How to read
+The JSON contains the same narrative as the human publication, stable entity IDs, relationships (source, predicate, target, claim, asOf), evidenceLedger and distinct product assessments for development, operational acceptance and commercial availability. Follow claim IDs to their dated sources and boundaries. A source contract is not runtime admission or permission. Public reading does not require private access; stop only an assertion or operation whose necessary authority is inaccessible. English is the public language.
 
-Human projection:
-https://status.fountain.coach/for-agents/
-
-Strategic business architecture:
-https://status.fountain.coach/business-architecture.json
-
-Human projection:
-https://status.fountain.coach/business-architecture/
-
-The business architecture distinguishes capabilities, assets, products, markets, business-model portfolio, Wardley strategy, evidence, risks, and hypotheses. Read state labels before treating a proposal as an existing or commercial fact. The public projection does not replace private runtime authority or MIDI Association normative authority.
-
-Language rule:
-The status estate is English-only. German projections and the language switch are offline; the canonical human routes are the English routes at https://status.fountain.coach/.
-
-Read the JSON router first. If it is unavailable, do not treat the human projection as machine authority; apply bootstrap-unreachable and STOP.
+Canonical source owner: https://github.com/Fountain-Coach/status.fountain.coach
+Git publication is distinct from a verified live release. Private runtime and Store contents remain protected. MIDI Association is the normative authority for MIDI 2.0.
