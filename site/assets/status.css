@@ -187,3 +187,20 @@ html[data-language="en"] [data-lang="en"] { display: inline; }
   .screenplay-page .screenplay-plate { break-inside: avoid; }
   .plate-stage { color: #111; background: #fff; }
 }
+
+/* Institutional reading: authored narrative precedes the analytical index. */
+.screenplay-page .breadcrumbs { display:block; margin:0 0 1.2rem; }
+.screenplay-page .breadcrumbs ol { display:flex; flex-wrap:wrap; gap:.35rem; margin:0; padding:0; list-style:none; font-size:.72rem; }
+.screenplay-page .breadcrumbs li { margin:0; }
+.screenplay-page .breadcrumbs li + li::before { content:' / '; color:var(--muted); }
+.screenplay-page .breadcrumbs a { padding:0; }
+.screenplay-page section[id], .screenplay-page h2[id], .screenplay-page dt[id] { scroll-margin-top:10rem; }
+.screenplay-page a { overflow-wrap:anywhere; }
+.semantic-assessment, .semantic-components { border-top:1px solid var(--line); margin:1rem 0; }
+.semantic-assessment dt, .semantic-components dt { font-weight:700; padding-top:.65rem; }
+.semantic-assessment dd, .semantic-components dd { margin:0; padding:0 0 .65rem; border-bottom:1px solid var(--line); color:var(--muted); }
+.semantic-relations { padding-left:1.4rem; }
+.semantic-controls { flex-wrap:wrap; margin-left:0; }
+@media (max-width:60rem) { html:not(.status-js) .site-rail { display:block; } html:not(.status-js) .semantic-controls { display:none; } .status-js .site-rail.open { display:block; } }
+@media print { .site-rail,.semantic-controls,.estate-nav { display:none !important; } .site-layout { display:block; } .screenplay-page { width:100%; padding:0; } body { color:#111; background:#fff; } }
+@media print { :root,:root[data-theme="dark"],:root[data-theme="light"] { color-scheme:light; --ink:#111; --muted:#333; --paper:#fff; --panel:#fff; --soft:#f1f1f1; --line:#bbb; --accent:#111; } .site-header { position:static; } .brand-logo { filter:none !important; } h2,h3 { break-after:avoid; } }
